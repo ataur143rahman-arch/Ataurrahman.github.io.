@@ -1,2 +1,2 @@
-# Ataurrahman.github.io.
+# Ataur.github.io.
 Vibe check
